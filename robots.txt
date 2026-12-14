@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grahammiranda13.github.io/graham-miranda-all/sitemap.xml
